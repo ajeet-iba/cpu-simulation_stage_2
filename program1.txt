@@ -1,0 +1,4 @@
+LOAD R0, 5
+LOAD R1, 3
+ADD R2, R0, R1 (R2 becomes 8)
+HALT

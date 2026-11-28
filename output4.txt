@@ -1,0 +1,42 @@
+Loaded 8 instructions from program4.txt
+Instruction 1: LOAD R0, 12
+  FETCH PC = 0, IR = 00 00 00 00 00001100, PC is now 1
+  DECODE opcode 00 = LOAD, dest = R0, number = 12
+  EXECUTE R0 = 12
+  R0 = 12  R1 = 0  R2 = 0  R3 = 0
+Instruction 2: LOAD R1, 7
+  FETCH PC = 1, IR = 00 01 00 00 00000111, PC is now 2
+  DECODE opcode 00 = LOAD, dest = R1, number = 7
+  EXECUTE R1 = 7
+  R0 = 12  R1 = 7  R2 = 0  R3 = 0
+Instruction 3: ADD R2, R0, R1
+  FETCH PC = 2, IR = 01 10 00 01 00000000, PC is now 3
+  DECODE opcode 01 = ADD, dest = R2, src1 = R0 (12), src2 = R1 (7)
+  EXECUTE R2 = 12 + 7 = 19
+  R0 = 12  R1 = 7  R2 = 19  R3 = 0
+Instruction 4: SUB R3, R2, R0
+  FETCH PC = 3, IR = 10 11 10 00 00000000, PC is now 4
+  DECODE opcode 10 = SUB, dest = R3, src1 = R2 (19), src2 = R0 (12)
+  EXECUTE R3 = 19 - 12 = 7
+  R0 = 12  R1 = 7  R2 = 19  R3 = 7
+Instruction 5: SUB R0, R1, R2
+  FETCH PC = 4, IR = 10 00 01 10 00000000, PC is now 5
+  DECODE opcode 10 = SUB, dest = R0, src1 = R1 (7), src2 = R2 (19)
+  EXECUTE R0 = 7 - 19 = -12
+  R0 = -12  R1 = 7  R2 = 19  R3 = 7
+Instruction 6: ADD R1, R2, R3
+  FETCH PC = 5, IR = 01 01 10 11 00000000, PC is now 6
+  DECODE opcode 01 = ADD, dest = R1, src1 = R2 (19), src2 = R3 (7)
+  EXECUTE R1 = 19 + 7 = 26
+  R0 = -12  R1 = 26  R2 = 19  R3 = 7
+Instruction 7: SUB R2, R3, R3
+  FETCH PC = 6, IR = 10 10 11 11 00000000, PC is now 7
+  DECODE opcode 10 = SUB, dest = R2, src1 = R3 (7), src2 = R3 (7)
+  EXECUTE R2 = 7 - 7 = 0
+  R0 = -12  R1 = 26  R2 = 0  R3 = 7
+Instruction 8: HALT
+  FETCH PC = 7, IR = 11 00 00 00 00000000, PC is now 8
+  DECODE opcode 11 = HALT
+  EXECUTE stop
+Finished.
+  R0 = -12  R1 = 26  R2 = 0  R3 = 7

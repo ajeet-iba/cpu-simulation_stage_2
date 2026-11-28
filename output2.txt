@@ -1,0 +1,32 @@
+Loaded 6 instructions from program2.txt
+Instruction 1: LOAD R0, 5
+  FETCH PC = 0, IR = 00 00 00 00 00000101, PC is now 1
+  DECODE opcode 00 = LOAD, dest = R0, number = 5
+  EXECUTE R0 = 5
+  R0 = 5  R1 = 0  R2 = 0  R3 = 0
+Instruction 2: LOAD R1, 3
+  FETCH PC = 1, IR = 00 01 00 00 00000011, PC is now 2
+  DECODE opcode 00 = LOAD, dest = R1, number = 3
+  EXECUTE R1 = 3
+  R0 = 5  R1 = 3  R2 = 0  R3 = 0
+Instruction 3: SUB R2, R0, R1
+  FETCH PC = 2, IR = 10 10 00 01 00000000, PC is now 3
+  DECODE opcode 10 = SUB, dest = R2, src1 = R0 (5), src2 = R1 (3)
+  EXECUTE R2 = 5 - 3 = 2
+  R0 = 5  R1 = 3  R2 = 2  R3 = 0
+Instruction 4: SUB R3, R1, R0
+  FETCH PC = 3, IR = 10 11 01 00 00000000, PC is now 4
+  DECODE opcode 10 = SUB, dest = R3, src1 = R1 (3), src2 = R0 (5)
+  EXECUTE R3 = 3 - 5 = -2
+  R0 = 5  R1 = 3  R2 = 2  R3 = -2
+Instruction 5: ADD R0, R0, R0
+  FETCH PC = 4, IR = 01 00 00 00 00000000, PC is now 5
+  DECODE opcode 01 = ADD, dest = R0, src1 = R0 (5), src2 = R0 (5)
+  EXECUTE R0 = 5 + 5 = 10
+  R0 = 10  R1 = 3  R2 = 2  R3 = -2
+Instruction 6: HALT
+  FETCH PC = 5, IR = 11 00 00 00 00000000, PC is now 6
+  DECODE opcode 11 = HALT
+  EXECUTE stop
+Finished.
+  R0 = 10  R1 = 3  R2 = 2  R3 = -2

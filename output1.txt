@@ -1,0 +1,22 @@
+Loaded 4 instructions from program1.txt
+Instruction 1: LOAD R0, 5
+  FETCH PC = 0, IR = 00 00 00 00 00000101, PC is now 1
+  DECODE opcode 00 = LOAD, dest = R0, number = 5
+  EXECUTE R0 = 5
+  R0 = 5  R1 = 0  R2 = 0  R3 = 0
+Instruction 2: LOAD R1, 3
+  FETCH PC = 1, IR = 00 01 00 00 00000011, PC is now 2
+  DECODE opcode 00 = LOAD, dest = R1, number = 3
+  EXECUTE R1 = 3
+  R0 = 5  R1 = 3  R2 = 0  R3 = 0
+Instruction 3: ADD R2, R0, R1
+  FETCH PC = 2, IR = 01 10 00 01 00000000, PC is now 3
+  DECODE opcode 01 = ADD, dest = R2, src1 = R0 (5), src2 = R1 (3)
+  EXECUTE R2 = 5 + 3 = 8
+  R0 = 5  R1 = 3  R2 = 8  R3 = 0
+Instruction 4: HALT
+  FETCH PC = 3, IR = 11 00 00 00 00000000, PC is now 4
+  DECODE opcode 11 = HALT
+  EXECUTE stop
+Finished.
+  R0 = 5  R1 = 3  R2 = 8  R3 = 0
